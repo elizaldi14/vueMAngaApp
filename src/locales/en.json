@@ -1,0 +1,14 @@
+{
+    "tabs": {
+        "home": "Home",
+        "library": "Library",
+        "search": "Search",
+        "account": "Account"
+    },
+
+    "library": {
+        "title": "Library",
+        "content": "Content that may be long...",
+        "button": "A button"
+    }
+}

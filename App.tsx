@@ -1,13 +1,12 @@
-import { ScreenContent } from 'components/ScreenContent';
-import { StatusBar } from 'expo-status-bar';
-
-import './global.css';
+import { NavigationContainer } from "@react-navigation/native";
+import TabsNavigator from "./src/navigation/TabNavigator";
+import "./global.css";
+import "./src/i18n";
 
 export default function App() {
   return (
-    <>
-      <ScreenContent title="Home" path="App.tsx"></ScreenContent>
-      <StatusBar style="auto" />
-    </>
+    <NavigationContainer>
+      <TabsNavigator />
+    </NavigationContainer>
   );
 }

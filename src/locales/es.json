@@ -1,0 +1,14 @@
+{
+    "tabs": {
+        "home": "Inicio",
+        "library": "Biblioteca",
+        "search": "Buscar",
+        "account": "Cuenta"
+    },
+
+    "library": {
+        "title": "Biblioteca",
+        "content": "Contenido que puede ser largo...",
+        "button": "Un botón"
+    }
+}
